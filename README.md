@@ -1,9 +1,10 @@
 # Philosopher PM
 
-Skills para investigar decisões de produto, preparar refinamentos com engenharia e avaliar negócios baseados em IA.
+Skills para pensar sem delegar o próprio pensamento, investigar decisões de produto, preparar refinamentos com engenharia e avaliar negócios baseados em IA.
 
 | Skill | Quando usar |
 | --- | --- |
+| [extreme-learning](.agents/skills/extreme-learning/SKILL.md) | Pensar, escrever e organizar ideias com um objetivo definido, contra o qual cada pedido é testado. |
 | [socratic-prd](.agents/skills/socratic-prd/SKILL.md) | Investigar o resultado desejado, a prova de sucesso e a relação causal com a solução proposta. |
 | [product-refinement](.agents/skills/product-refinement/SKILL.md) | Transformar demandas de produto em rascunhos para refinamento com engenharia. |
 | [oaas-strategy](.agents/skills/oaas-strategy/SKILL.md) | Avaliar negócios de AI-enabled services / Outcomes as a Service em oito critérios, com total de 40 pontos. |
@@ -11,6 +12,8 @@ Skills para investigar decisões de produto, preparar refinamentos com engenhari
 Abra este repositório no Codex e invoque a skill pelo nome, acompanhada do contexto da sua demanda. Exemplos:
 
 ```text
+$extreme-learning decidir o desenho desta skill
+
 $socratic-prd Quero investigar se esta funcionalidade resolve o problema dos clientes: ...
 
 $product-refinement Prepare esta demanda para refinamento com engenharia: ...
