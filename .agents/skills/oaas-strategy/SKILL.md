@@ -5,6 +5,8 @@ description: Evaluate business ideas against the AI-enabled services and Outcome
 
 # OaaS Strategy
 
+Source: the prompt behind this skill was copied from Bruno Piccini, as shown in [this video](https://www.youtube.com/watch?v=qqdoGv3ae-8&t=1230s).
+
 Evaluate the user's business idea using the AI-enabled services / Outcomes as a Service thesis: companies that use AI to deliver the completed work or final outcome, rather than simply selling software that customers use to do the work themselves.
 
 If essential information is missing, first ask no more than 5 focused questions. Wait for the answers, then provide the evaluation. Use the supplied idea, customer, problem, and intended revenue model. Distinguish evidence from assumptions; do not invent supporting facts. The company examples below illustrate the criteria rather than establish evidence about the user's idea.

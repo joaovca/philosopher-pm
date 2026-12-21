@@ -21,6 +21,6 @@ $product-refinement Prepare esta demanda para refinamento com engenharia: ...
 $oaas-strategy Avalie esta ideia: [ideia, cliente, problema e modelo de receita].
 ```
 
-As skills ficam em `.agents/skills/`. `product-refinement` e `socratic-prd` são cópias locais completas, incluindo seus metadados, e podem evoluir independentemente das originais. A skill `oaas-strategy` foi escrita em inglês com base no prompt fornecido.
+As skills ficam em `.agents/skills/`. `product-refinement` e `socratic-prd` são cópias locais completas, incluindo seus metadados, e podem evoluir independentemente das originais. A skill `oaas-strategy` foi escrita em inglês com base em um prompt copiado de Bruno Piccini, [neste vídeo](https://www.youtube.com/watch?v=qqdoGv3ae-8&t=1230s).
 
 [AGENTS.md](AGENTS.md) orienta os agentes sobre a escolha dos workflows. Este repositório contém instruções Markdown e não exige instalação de dependências para uso.
