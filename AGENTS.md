@@ -5,6 +5,7 @@ This repository contains project-local skills in `.agents/skills/`.
 Read the relevant skill before applying its workflow:
 
 - For thinking, writing and organizing ideas against a user-written objective, use `.agents/skills/extreme-learning/SKILL.md`.
+- For exploring radically different interfaces for a problem, rather than visual variations of one screen, use `.agents/skills/next-interface/SKILL.md`.
 - For discovery of a request's outcome, success proof, and causal fit, use `.agents/skills/socratic-prd/SKILL.md`.
 - For product drafts ready for engineering refinement, use `.agents/skills/product-refinement/SKILL.md`.
 - For evaluating an AI-enabled service business using eight scored criteria, use `.agents/skills/oaas-strategy/SKILL.md`.

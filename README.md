@@ -5,6 +5,7 @@ Skills para pensar sem delegar o próprio pensamento, investigar decisões de pr
 | Skill | Quando usar |
 | --- | --- |
 | [extreme-learning](.agents/skills/extreme-learning/SKILL.md) | Pensar, escrever e organizar ideias com um objetivo definido, contra o qual cada pedido é testado. |
+| [next-interface](.agents/skills/next-interface/SKILL.md) | Abrir interfaces radicalmente diferentes para um mesmo problema, em vez de variações da mesma tela. |
 | [socratic-prd](.agents/skills/socratic-prd/SKILL.md) | Investigar o resultado desejado, a prova de sucesso e a relação causal com a solução proposta. |
 | [product-refinement](.agents/skills/product-refinement/SKILL.md) | Transformar demandas de produto em rascunhos para refinamento com engenharia. |
 | [oaas-strategy](.agents/skills/oaas-strategy/SKILL.md) | Avaliar negócios de AI-enabled services / Outcomes as a Service em oito critérios, com total de 40 pontos. |
@@ -13,6 +14,8 @@ Abra este repositório no Codex e invoque a skill pelo nome, acompanhada do cont
 
 ```text
 $extreme-learning decidir o desenho desta skill
+
+$next-interface Clientes esperam uma hora na fila para perguntar sobre a própria conta
 
 $socratic-prd Quero investigar se esta funcionalidade resolve o problema dos clientes: ...
 
